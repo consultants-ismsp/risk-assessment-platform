@@ -1,0 +1,120 @@
+/* ComplixShield 톤의 상단 메뉴 바 (브랜드 + 메뉴 + CTA) */
+.site {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 26px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+.brandText {
+  line-height: 1.1;
+}
+.brandText b {
+  font-size: 20.5px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: 3px;
+}
+.brandText span {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+  letter-spacing: 0.4px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  line-height: 1.2;
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--muted);
+  white-space: nowrap;
+}
+/* 트랙 배지(자산취약점/관리체계) — 2트랙을 메뉴에서 바로 드러냄 */
+.tabBadge {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.2px;
+}
+.link.on .tabBadge {
+  color: var(--primary);
+}
+.link:hover {
+  background: var(--surface-2);
+  text-decoration: none;
+}
+.link.on {
+  color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.spacer {
+  flex: 1;
+}
+
+.cta {
+  display: flex;
+  gap: 8px;
+}
+.btn {
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+.solid {
+  background: var(--primary);
+  color: #fff;
+}
+.solid:hover {
+  filter: brightness(1.08);
+}
+.ghost {
+  background: var(--surface);
+  color: var(--primary);
+  border-color: var(--line);
+}
+.ghost:hover {
+  background: var(--surface-2);
+}
+
+@media (max-width: 820px) {
+  .site {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .brandText span {
+    display: none;
+  }
+  .link {
+    padding: 7px 10px;
+    font-size: 14px;
+  }
+}

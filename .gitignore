@@ -1,0 +1,33 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.log
+
+# env
+.env
+.env*.local
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# 검토용 입력 산출물(실제 고객 데이터) — 커밋 제외
+_inputs/
+
+# 이식 원본 레퍼런스 + 원본 산출물 — 공개 저장소엔 순수 프로젝트만 올림
+_reference/
+
+# 내부 작업 지침 / 계획 문서 / 로컬 설정 — 공개 제외
+CLAUDE.md
+.claude/
+02_클로드코드_프롬프트.md
+구조개편_Phase.md

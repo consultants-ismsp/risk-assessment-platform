@@ -1,0 +1,53 @@
+/* 미니 마크다운 렌더 스타일 */
+.md {
+  color: var(--ink);
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+.h2 {
+  font-size: 18.5px;
+  font-weight: 800;
+  color: var(--ink);
+  margin: 16px 0 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.h3 {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 14px 0 6px;
+}
+.p {
+  margin: 6px 0;
+}
+.ul {
+  margin: 6px 0 6px 2px;
+  padding-left: 18px;
+}
+.ul li {
+  margin: 3px 0;
+}
+.tablewrap {
+  overflow-x: auto;
+  margin: 8px 0;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+.table th,
+.table td {
+  border: 1px solid var(--line);
+  padding: 6px 9px;
+  text-align: left;
+}
+.table th {
+  background: var(--surface-2);
+  color: var(--ink); /* 전역 th(color:#fff)가 밝은 배경에서 안 보이던 문제 보정 */
+  font-weight: 800;
+  /* 전역 th 의 데이터표용 속성(sticky·클릭 커서)은 프로즈 표에 불필요 */
+  position: static;
+  cursor: default;
+}
